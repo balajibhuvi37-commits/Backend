@@ -4,11 +4,11 @@ const Counter = ({ count, setCount }) => {
   console.log("Counter Component Rendered");
 
   const handleIncrement = () => {
-    setCount((prev) => prev + 1);
+    setCount((prev) => p + 1);
   };
 
   const handleDecrement = () => {
-    setCount((prev) => prev - 1);
+    setCount((prev) => p - 1);
   };
 
   return (
