@@ -1,0 +1,32 @@
+1. What is Node.js? What are its main features?
+Node.js is a JavaScript runtime environment that allows us to run JavaScript outside the browser.
+
+
+
+2. Is Node.js a programming language, framework, or runtime environment?
+Node.js is a JavaScript Runtime Environment.
+
+It is not a programming language or framework. It allows JavaScript to run outside the browser.
+
+3. Difference between Synchronous and Asynchronous programming?
+Synchronous:
+- Executes one task at a time.
+- Waits for one task to finish before starting another.
+- Blocking operation.
+Asynchronous:
+- Does not wait for a task to finish.
+- Can handle other operations while waiting.
+- Non-blocking operation.
+
+4. What is the Event Loop in Node.js?
+The Event Loop is a mechanism that helps Node.js handle asynchronous operations.
+
+It checks whether the Call Stack is empty and executes pending callbacks.
+
+It helps Node.js handle multiple operations efficiently.
+
+
+
+6. What is Express.js? Why do we use Express.js instead of plain Node.js?
+Express.js is a web framework built on Node.js. It is used to create web servers and REST APIs.
+
